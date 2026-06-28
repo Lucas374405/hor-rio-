@@ -1,0 +1,35 @@
+<h1>Horários Cadastrados</h1>
+
+<table border="1">
+
+    <tr>
+
+        <th>ID</th>
+        <th>Usuário</th>
+        <th>Sala</th>
+        <th>Finalidade</th>
+        <th>Duração</th>
+
+    </tr>
+
+    {{#each horarios}}
+
+    <tr>
+
+        <td>{{id}}</td>
+        <td>{{userId}}</td>
+        <td>{{roomId}}</td>
+        <td>{{purpose}}</td>
+        <td>{{durationMinutes}} minutos</td>
+
+    </tr>
+
+    {{/each}}
+
+</table>
+
+<br>
+
+<a href="/horarios/novo">
+    Novo horário
+</a>    

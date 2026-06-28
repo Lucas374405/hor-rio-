@@ -1,0 +1,59 @@
+<h1>Cadastro de Horário</h1>
+
+<form action="/horarios" method="POST">
+
+    <input type="hidden" name="userId" value="{{userId}}">
+
+    <p>Sala/Laboratório</p>
+
+    <select name="roomId" required>
+
+        <option value="">Selecione</option>
+
+        {{#each rooms}}
+
+            <option value="{{id}}">
+                {{name}} - {{type}}
+            </option>
+
+        {{/each}}
+
+    </select>
+
+    <p>Finalidade</p>
+
+    <input
+        type="text"
+        name="purpose"
+        required
+    >
+
+    <p>Início</p>
+
+    <input
+        type="datetime-local"
+        name="startTime"
+        required
+    >
+
+    <p>Fim</p>
+
+    <input
+        type="datetime-local"
+        name="endTime"
+        required
+    >
+
+    <p>Observações</p>
+
+    <textarea
+        name="notes"
+    ></textarea>
+
+    <br><br>
+
+    <button type="submit">
+        Salvar Horário
+    </button>
+
+</form>
